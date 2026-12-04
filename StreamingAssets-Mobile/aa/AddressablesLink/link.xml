@@ -1,13 +1,60 @@
 <linker>
+  <assembly fullname="Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null">
+    <type fullname="HerbertMacaulay.BakedCopyPose" preserve="all" />
+    <type fullname="HerbertMacaulay.BankLife" preserve="all" />
+    <type fullname="HerbertMacaulay.CarDealer" preserve="all" />
+    <type fullname="HerbertMacaulay.FuelStation" preserve="all" />
+    <type fullname="HerbertMacaulay.Hawkers" preserve="all" />
+    <type fullname="HerbertMacaulay.HerbertAudio" preserve="all" />
+    <type fullname="HerbertMacaulay.HerbertInGame" preserve="all" />
+    <type fullname="HerbertMacaulay.HerbertStreet" preserve="all" />
+    <type fullname="HerbertMacaulay.HerbertWeather" preserve="all" />
+    <type fullname="HerbertMacaulay.HerbertYabaMap" preserve="all" />
+    <type fullname="HerbertMacaulay.HeroDriver" preserve="all" />
+    <type fullname="HerbertMacaulay.LagosTimeOfDay" preserve="all" />
+    <type fullname="HerbertMacaulay.Occupants" preserve="all" />
+    <type fullname="HerbertMacaulay.PlaceJump" preserve="all" />
+    <type fullname="HerbertMacaulay.PlayerCompanions" preserve="all" />
+    <type fullname="HerbertMacaulay.PlayerCrime" preserve="all" />
+    <type fullname="HerbertMacaulay.PlayerStats" preserve="all" />
+    <type fullname="HerbertMacaulay.PolicePatrol" preserve="all" />
+    <type fullname="HerbertMacaulay.PoliceStation" preserve="all" />
+    <type fullname="HerbertMacaulay.PosStands" preserve="all" />
+    <type fullname="HerbertMacaulay.ShopStore" preserve="all" />
+    <type fullname="HerbertMacaulay.StreetCrowd" preserve="all" />
+    <type fullname="HerbertMacaulay.StreetPeople" preserve="all" />
+    <type fullname="HerbertMacaulay.StreetPlayer" preserve="all" />
+    <type fullname="HerbertMacaulay.StreetTraffic" preserve="all" />
+    <type fullname="HerbertMacaulay.TouchControls" preserve="all" />
+    <type fullname="HerbertMacaulay.CarDealer/Offer" preserve="nothing" serialized="true" />
+    <type fullname="HerbertMacaulay.ShopStore/Counter" preserve="nothing" serialized="true" />
+    <type fullname="HerbertMacaulay.ShopStore/Entry" preserve="nothing" serialized="true" />
+    <type fullname="HerbertMacaulay.Hawkers/Item" preserve="nothing" serialized="true" />
+    <type fullname="HerbertMacaulay.Hawkers/Seller" preserve="nothing" serialized="true" />
+    <type fullname="HerbertMacaulay.Occupants/KindSeats" preserve="nothing" serialized="true" />
+    <type fullname="HerbertMacaulay.PolicePatrol/Site" preserve="nothing" serialized="true" />
+    <type fullname="HerbertMacaulay.StreetCrowd/Side" preserve="nothing" serialized="true" />
+    <type fullname="HerbertMacaulay.StreetFrame" preserve="nothing" serialized="true" />
+    <type fullname="HerbertMacaulay.StreetPeople/Look" preserve="nothing" serialized="true" />
+    <type fullname="HerbertMacaulay.StreetPlayer/CarSpot" preserve="nothing" serialized="true" />
+    <type fullname="HerbertMacaulay.StreetTraffic/BusStop" preserve="nothing" serialized="true" />
+    <type fullname="HerbertMacaulay.StreetTraffic/FleetEntry" preserve="nothing" serialized="true" />
+    <type fullname="HerbertMacaulay.StreetTraffic/ParkedSlot" preserve="nothing" serialized="true" />
+    <type fullname="HerbertMacaulay.StreetTraffic/Slot" preserve="nothing" serialized="true" />
+    <type fullname="HerbertMacaulay.StreetTraffic/SpeedZone" preserve="nothing" serialized="true" />
+  </assembly>
   <assembly fullname="Eko.Gameplay.Esiri, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null">
     <type fullname="Eko.Gameplay.Esiri.NpcTalker" preserve="all" />
     <type fullname="Eko.Gameplay.Esiri.PoliceOfficer" preserve="all" />
     <type fullname="Eko.Gameplay.Esiri.PolicePatrolCar" preserve="all" />
     <type fullname="Eko.Gameplay.Esiri.SandboxStudioLook" preserve="all" />
     <type fullname="Eko.Gameplay.Esiri.SandboxTrafficCar" preserve="all" />
-    <type fullname="Eko.Gameplay.Esiri.SandboxWalker" preserve="all" />
     <type fullname="Eko.Gameplay.Esiri.StreetLife.StreetLifeDirector" preserve="all" />
     <type fullname="NigerianPoliceHiluxVisuals" preserve="all" />
+    <type fullname="Eko.Gameplay.Esiri.StreetLife.StreetLifeDirector/BusyZone" preserve="nothing" serialized="true" />
+    <type fullname="Eko.Gameplay.Esiri.StreetLife.StreetLifeDirector/Link" preserve="nothing" serialized="true" />
+    <type fullname="Eko.Gameplay.Esiri.StreetLife.StreetLifeDirector/ShopArea" preserve="nothing" serialized="true" />
+    <type fullname="Eko.Gameplay.Esiri.StreetLife.StreetLifeDirector/Zone" preserve="nothing" serialized="true" />
   </assembly>
   <assembly fullname="Eko.Runtime, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null">
     <type fullname="AISensor" preserve="all" />
@@ -20,6 +67,7 @@
     <type fullname="CarController" preserve="all" />
     <type fullname="CarHorn" preserve="all" />
     <type fullname="CarNameInfo" preserve="all" />
+    <type fullname="CC.BlendshapeManager" preserve="all" />
     <type fullname="CC.CharacterCustomization" preserve="all" />
     <type fullname="CC.DeleteOnStart" preserve="all" />
     <type fullname="CC.HeadColliders" preserve="all" />
@@ -43,6 +91,7 @@
     <type fullname="Eko.CharacterStudio.StudioCatalog" preserve="all" />
     <type fullname="Eko.Content.StageStandIn" preserve="all" />
     <type fullname="Eko.Content.StoreInterior" preserve="all" />
+    <type fullname="Eko.Court.CourtAudience" preserve="all" />
     <type fullname="Eko.Debugging.PerformanceDebugger" preserve="all" />
     <type fullname="Eko.Geospatial.YabaChunk" preserve="all" />
     <type fullname="Eko.Geospatial.YabaChunkRenderer" preserve="all" />
@@ -55,8 +104,19 @@
     <type fullname="Eko.Geospatial.YabaSpeedLimits" preserve="all" />
     <type fullname="Eko.Gym.GymDoubleDoor" preserve="all" />
     <type fullname="Eko.Gym.GymSetup" preserve="all" />
+    <type fullname="Eko.Gym.GymSlideDoor" preserve="all" />
+    <type fullname="Eko.Gym.GymSmoothieBar" preserve="all" />
+    <type fullname="Eko.NPC.EkoAccessRoad" preserve="all" />
+    <type fullname="Eko.NPC.EkoClearedBuilding" preserve="all" />
+    <type fullname="Eko.NPC.EkoNPCZone" preserve="all" />
+    <type fullname="Eko.Police.PoliceCell" preserve="all" />
+    <type fullname="Eko.Police.PoliceChair" preserve="all" />
+    <type fullname="Eko.Police.PoliceDoor" preserve="all" />
+    <type fullname="Eko.Police.PoliceDoubleDoor" preserve="all" />
+    <type fullname="Eko.Police.PoliceStation" preserve="all" />
     <type fullname="Eko.Rendering.DistanceCull" preserve="all" />
     <type fullname="Eko.Rendering.FarProxyCell" preserve="all" />
+    <type fullname="Eko.Rendering.MergedStaticGroup" preserve="all" />
     <type fullname="Eko.Rendering.QualityLodSet" preserve="all" />
     <type fullname="Eko.Shops.ShopCounter" preserve="all" />
     <type fullname="EmoteWheel" preserve="all" />
@@ -70,6 +130,7 @@
     <type fullname="Health" preserve="all" />
     <type fullname="HomeWallCutaway" preserve="all" />
     <type fullname="Instance" preserve="all" />
+    <type fullname="InstancedProp" preserve="all" />
     <type fullname="ItemShopInteraction" preserve="all" />
     <type fullname="ItemSpawner" preserve="all" />
     <type fullname="KillMessage" preserve="all" />
@@ -137,11 +198,13 @@
     <type fullname="Eko.Rendering.QualityLodSet/Entry" preserve="nothing" serialized="true" />
     <type fullname="Eko.Shops.ShopEntry" preserve="nothing" serialized="true" />
     <type fullname="Eko.Shops.ShopWear" preserve="nothing" serialized="true" />
-    <type fullname="CompanionItem" preserve="nothing" serialized="true" />
     <type fullname="Eko.Geospatial.YabaPlaces/Landmark" preserve="nothing" serialized="true" />
     <type fullname="Eko.Geospatial.YabaPlaces/NavEdge" preserve="nothing" serialized="true" />
     <type fullname="Eko.Geospatial.YabaPlaces/SpeedZone" preserve="nothing" serialized="true" />
     <type fullname="Eko.Geospatial.YabaPlaces/Street" preserve="nothing" serialized="true" />
+    <type fullname="CC.CC_CharacterData" preserve="nothing" serialized="true" />
+    <type fullname="CC.ColliderSetup" preserve="nothing" serialized="true" />
+    <type fullname="CompanionItem" preserve="nothing" serialized="true" />
     <type fullname="EmoteWheelItem" preserve="nothing" serialized="true" />
     <type fullname="LoadingScreenItem" preserve="nothing" serialized="true" />
     <type fullname="RedicionStudio.InventorySystem.Item" preserve="nothing" serialized="true" />
@@ -153,8 +216,6 @@
     <type fullname="VehicleEnterExit.VehicleSync/Seat" preserve="nothing" serialized="true" />
     <type fullname="VehicleEntry" preserve="nothing" serialized="true" />
     <type fullname="WorldObjectEntry" preserve="nothing" serialized="true" />
-    <type fullname="CC.CC_CharacterData" preserve="nothing" serialized="true" />
-    <type fullname="CC.ColliderSetup" preserve="nothing" serialized="true" />
     <type fullname="Eko.Geospatial.YabaBuildingRecord" preserve="nothing" serialized="true" />
     <type fullname="Eko.Geospatial.YabaCellPlacements" preserve="nothing" serialized="true" />
     <type fullname="Eko.Geospatial.YabaKitPalette/Part" preserve="nothing" serialized="true" />
@@ -257,12 +318,12 @@
     <type fullname="UnityEngine.Rendering.Universal.UniversalAdditionalLightData" preserve="all" />
     <type fullname="UnityEngine.Rendering.Universal.Vignette" preserve="all" />
     <type fullname="UnityEngine.Rendering.Universal.WhiteBalance" preserve="all" />
-    <type fullname="UnityEngine.Rendering.Universal.TemporalAA/Settings" preserve="nothing" serialized="true" />
     <type fullname="UnityEngine.Rendering.Universal.BloomFilterModeParameter" preserve="nothing" serialized="true" />
     <type fullname="UnityEngine.Rendering.Universal.DownscaleParameter" preserve="nothing" serialized="true" />
     <type fullname="UnityEngine.Rendering.Universal.HDRACESPresetParameter" preserve="nothing" serialized="true" />
     <type fullname="UnityEngine.Rendering.Universal.NeutralRangeReductionModeParameter" preserve="nothing" serialized="true" />
     <type fullname="UnityEngine.Rendering.Universal.TonemappingModeParameter" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.Rendering.Universal.TemporalAA/Settings" preserve="nothing" serialized="true" />
   </assembly>
   <assembly fullname="Unity.ResourceManager, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null" preserve="all">
     <type fullname="UnityEngine.ResourceManagement.ResourceProviders.AssetBundleProvider" preserve="all" />
@@ -361,10 +422,10 @@
     <type fullname="UnityEngine.Vector2" preserve="nothing" serialized="true" />
     <type fullname="UnityEngine.Vector3" preserve="nothing" serialized="true" />
     <type fullname="UnityEngine.Vector4" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.LayerMask" preserve="nothing" serialized="true" />
     <type fullname="UnityEngine.Events.ArgumentCache" preserve="nothing" serialized="true" />
     <type fullname="UnityEngine.Events.PersistentListenerMode" preserve="nothing" serialized="true" />
     <type fullname="UnityEngine.Events.UnityEvent" preserve="nothing" serialized="true" />
-    <type fullname="UnityEngine.LayerMask" preserve="nothing" serialized="true" />
     <type fullname="UnityEngine.Quaternion" preserve="nothing" serialized="true" />
     <type fullname="UnityEngine.RectOffset" preserve="nothing" serialized="true" />
     <type fullname="UnityEngine.Vector2Int" preserve="nothing" serialized="true" />
@@ -385,6 +446,7 @@
   </assembly>
   <assembly fullname="UnityEngine.TextRenderingModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null">
     <type fullname="UnityEngine.Font" preserve="all" />
+    <type fullname="UnityEngine.TextMesh" preserve="all" />
   </assembly>
   <assembly fullname="UnityEngine.UI, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null">
     <type fullname="UnityEngine.EventSystems.EventSystem" preserve="all" />

@@ -198,11 +198,13 @@
     <type fullname="Eko.Rendering.QualityLodSet/Entry" preserve="nothing" serialized="true" />
     <type fullname="Eko.Shops.ShopEntry" preserve="nothing" serialized="true" />
     <type fullname="Eko.Shops.ShopWear" preserve="nothing" serialized="true" />
-    <type fullname="CompanionItem" preserve="nothing" serialized="true" />
     <type fullname="Eko.Geospatial.YabaPlaces/Landmark" preserve="nothing" serialized="true" />
     <type fullname="Eko.Geospatial.YabaPlaces/NavEdge" preserve="nothing" serialized="true" />
     <type fullname="Eko.Geospatial.YabaPlaces/SpeedZone" preserve="nothing" serialized="true" />
     <type fullname="Eko.Geospatial.YabaPlaces/Street" preserve="nothing" serialized="true" />
+    <type fullname="CC.CC_CharacterData" preserve="nothing" serialized="true" />
+    <type fullname="CC.ColliderSetup" preserve="nothing" serialized="true" />
+    <type fullname="CompanionItem" preserve="nothing" serialized="true" />
     <type fullname="EmoteWheelItem" preserve="nothing" serialized="true" />
     <type fullname="LoadingScreenItem" preserve="nothing" serialized="true" />
     <type fullname="RedicionStudio.InventorySystem.Item" preserve="nothing" serialized="true" />
@@ -214,8 +216,6 @@
     <type fullname="VehicleEnterExit.VehicleSync/Seat" preserve="nothing" serialized="true" />
     <type fullname="VehicleEntry" preserve="nothing" serialized="true" />
     <type fullname="WorldObjectEntry" preserve="nothing" serialized="true" />
-    <type fullname="CC.CC_CharacterData" preserve="nothing" serialized="true" />
-    <type fullname="CC.ColliderSetup" preserve="nothing" serialized="true" />
     <type fullname="Eko.Geospatial.YabaBuildingRecord" preserve="nothing" serialized="true" />
     <type fullname="Eko.Geospatial.YabaCellPlacements" preserve="nothing" serialized="true" />
     <type fullname="Eko.Geospatial.YabaKitPalette/Part" preserve="nothing" serialized="true" />
@@ -318,12 +318,12 @@
     <type fullname="UnityEngine.Rendering.Universal.UniversalAdditionalLightData" preserve="all" />
     <type fullname="UnityEngine.Rendering.Universal.Vignette" preserve="all" />
     <type fullname="UnityEngine.Rendering.Universal.WhiteBalance" preserve="all" />
-    <type fullname="UnityEngine.Rendering.Universal.TemporalAA/Settings" preserve="nothing" serialized="true" />
     <type fullname="UnityEngine.Rendering.Universal.BloomFilterModeParameter" preserve="nothing" serialized="true" />
     <type fullname="UnityEngine.Rendering.Universal.DownscaleParameter" preserve="nothing" serialized="true" />
     <type fullname="UnityEngine.Rendering.Universal.HDRACESPresetParameter" preserve="nothing" serialized="true" />
     <type fullname="UnityEngine.Rendering.Universal.NeutralRangeReductionModeParameter" preserve="nothing" serialized="true" />
     <type fullname="UnityEngine.Rendering.Universal.TonemappingModeParameter" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.Rendering.Universal.TemporalAA/Settings" preserve="nothing" serialized="true" />
   </assembly>
   <assembly fullname="Unity.ResourceManager, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null" preserve="all">
     <type fullname="UnityEngine.ResourceManagement.ResourceProviders.AssetBundleProvider" preserve="all" />
@@ -422,10 +422,10 @@
     <type fullname="UnityEngine.Vector2" preserve="nothing" serialized="true" />
     <type fullname="UnityEngine.Vector3" preserve="nothing" serialized="true" />
     <type fullname="UnityEngine.Vector4" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.LayerMask" preserve="nothing" serialized="true" />
     <type fullname="UnityEngine.Events.ArgumentCache" preserve="nothing" serialized="true" />
     <type fullname="UnityEngine.Events.PersistentListenerMode" preserve="nothing" serialized="true" />
     <type fullname="UnityEngine.Events.UnityEvent" preserve="nothing" serialized="true" />
-    <type fullname="UnityEngine.LayerMask" preserve="nothing" serialized="true" />
     <type fullname="UnityEngine.Quaternion" preserve="nothing" serialized="true" />
     <type fullname="UnityEngine.RectOffset" preserve="nothing" serialized="true" />
     <type fullname="UnityEngine.Vector2Int" preserve="nothing" serialized="true" />
