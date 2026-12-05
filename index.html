@@ -31,6 +31,17 @@
     </div>
     <script>
       let canvas = document.querySelector("#unity-canvas");
+      canvas.addEventListener("webglcontextlost", function ekoContextLost() {
+        if (document.getElementById("eko-context-lost")) return;
+        var d = document.createElement("div");
+        d.id = "eko-context-lost";
+        d.style.cssText = "position:fixed;inset:0;z-index:99999;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:18px;background:#131410;color:#F3EEE2;font:600 18px system-ui,sans-serif;text-align:center;padding:24px;cursor:pointer";
+        d.innerHTML = "<div style='font-size:22px;color:#F4C20D'>The game's graphics stopped</div>" +
+          "<div style='max-width:420px;opacity:.85'>This device ran short of memory. Closing other apps and browser tabs helps.</div>" +
+          "<div style='background:#F4C20D;color:#131410;padding:12px 28px;border-radius:8px'>Tap to reload</div>";
+        d.addEventListener("click", function () { location.reload(); });
+        document.body.appendChild(d);
+      });
       let fullscreenContainer = document.querySelector("#unity-fullscreen-container");
 
       // Shows a temporary message banner/ribbon for a few seconds, or
